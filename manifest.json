@@ -1,0 +1,27 @@
+{
+  "name": "リクジョウタイム｜陸上の計測",
+  "short_name": "リクジョウタイム",
+  "description": "短距離（最大8レーン）：スタートの合図を音声と音で出し、ゴールした順にレーンのボタンをタップ（間違えたら取り消し）。走る人を名簿から組に割り当て、記録はレーン×組で自動整理。持久走：大勢をいっしょにスタートして、周回ごとに番号ボタンをタップ",
+  "id": "/rikujou-time/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#dc2626",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
